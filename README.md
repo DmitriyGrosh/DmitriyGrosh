@@ -1,12 +1,12 @@
 ### Hi, I'm Dmitriy
 
-Frontend engineer from Rostov-on-Don, Russia. I build interfaces and small tools — usually where UI meets AI.
+Full-stack engineer from Rostov-on-Don, Russia. I build interfaces, APIs and small tools — usually where UI meets AI.
 
 - Studying at **MIPT** (Phystech), applied math & CS.
 
 ### Work
 
-- **Frontend engineer at [ITooLabs](https://itoolabs.ru)** — telecom platform for operators: call-center and B2B admin interfaces in Vue 3 + TypeScript, platform scripts on the JS Shell API, REST endpoints.
+- **Full-stack engineer at [ITooLabs](https://itoolabs.ru)** — telecom platform for operators. Frontend: Vue 3 + TypeScript UIs for call centers and B2B admins. Backend: REST API endpoints, WebSocket subscriptions, CRM integrations and CDR processing, all in server-side JavaScript on the platform's own engine.
 - **Previously at [Blooper AI](https://blooper.ai)** — an AI tool that turns a brief into storyboard frames and clips, and keeps the team's decisions across projects. React · Reatom · Ant Design · Vite · Turborepo.
 
 ### Things I build
