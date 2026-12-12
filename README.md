@@ -30,4 +30,4 @@ Frontend engineer from Rostov-on-Don, Russia. I build interfaces and small tools
 
 ### Contact
 
-`grosh.da@phystech.edu` · X: [@dmitrij14400](https://x.com/dmitrij14400)
+`grosh.da@phystech.edu` · X: [@dmitrij14400](https://x.com/dmitrij14400) · LinkedIn: [dmitriy-grosh](https://www.linkedin.com/in/dmitriy-grosh-83642a229/)
