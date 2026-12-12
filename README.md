@@ -20,7 +20,7 @@ Frontend engineer from Rostov-on-Don, Russia. I build interfaces and small tools
 
 | Project | What it is |
 | --- | --- |
-| **[figma-plugin-live-stats](https://github.com/DmitriyGrosh/figma-plugin-live-stats)** | Figma/Slides plugin: text layers update live over WebSocket; ships with a demo server and a voting Mini App |
+| **[figma-plugin-live-stats](https://github.com/DmitriyGrosh/figma-plugin-live-stats)** | Figma/Slides plugin: `stats:*` text layers update live over WebSocket; ships with a demo server that simulates votes |
 | **[tma-starter](https://github.com/DmitriyGrosh/tma-starter)** | Telegram Mini App starter: React + TS + Vite, Docker, nginx HTTPS, production build |
 | **[alco-tester](https://github.com/DmitriyGrosh/alco-tester)** | Blood alcohol calculator: Widmark formula and an ADE curve over the evening. React 19 + TS, Reatom, RU/EN i18n, 23 unit tests, pnpm + Turborepo |
 
