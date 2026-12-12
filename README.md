@@ -8,6 +8,7 @@ Full-stack engineer from Rostov-on-Don, Russia. I build interfaces, APIs and sma
 
 - **Full-stack engineer at [ITooLabs](https://itoolabs.ru)** — telecom platform for operators. Frontend: Vue 3 + TypeScript UIs for call centers and B2B admins. Backend: REST API endpoints, WebSocket subscriptions, CRM integrations and CDR processing, all in server-side JavaScript on the platform's own engine.
 - **Previously at [Blooper AI](https://blooper.ai)** — an AI tool that turns a brief into storyboard frames and clips, and keeps the team's decisions across projects. React · Reatom · Ant Design · Vite · Turborepo.
+- **Frontend engineer at [WIS Software](https://github.com/wis-software)** — two years of outstaff work on React frontends for client projects.
 
 ### Things I build
 
