@@ -6,8 +6,8 @@ Frontend engineer from Rostov-on-Don, Russia. I build interfaces and small tools
 
 ### Work
 
-- **Frontend engineer at [Blooper AI](https://blooper.ai)** — an AI tool that turns a brief into storyboard frames and clips, and keeps the team's decisions across projects. React · Reatom · Ant Design · Vite · Turborepo.
-- **Telecom platform** — frontend for call-center and B2B admin UIs. Vue 3 · TypeScript.
+- **Frontend engineer at [ITooLabs](https://itoolabs.ru)** — telecom platform for operators: call-center and B2B admin interfaces in Vue 3 + TypeScript, platform scripts on the JS Shell API, REST endpoints.
+- **Previously at [Blooper AI](https://blooper.ai)** — an AI tool that turns a brief into storyboard frames and clips, and keeps the team's decisions across projects. React · Reatom · Ant Design · Vite · Turborepo.
 
 ### Things I build
 
