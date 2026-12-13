@@ -1,6 +1,6 @@
 ### Hi, I'm Dmitriy
 
-Full-stack engineer from Rostov-on-Don, Russia. I build interfaces, APIs and small tools — usually where UI meets AI.
+Full-stack engineer from Rostov-on-Don, Russia. I build interfaces, APIs and small tools.
 
 - Studying at **MIPT** (Phystech), applied math & CS.
 
